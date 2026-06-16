@@ -1,0 +1,791 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(
+        135deg,
+        #fff5f5,
+        #ffe4e6,
+        #fff1f2
+    );
+    min-height:100vh;
+    overflow-x:hidden;
+    color:#6b2140;
+}
+
+/* SECTION CONTROL */
+
+.screen{
+    min-height:100vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:40px;
+}
+
+.active{
+    display:flex;
+}
+
+/* PROPOSAL CARD */
+
+.card{
+    width:90%;
+    max-width:700px;
+    padding:35px;
+    text-align:center;
+
+    background:rgba(255,255,255,0.4);
+    backdrop-filter:blur(12px);
+
+    border-radius:30px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.1);
+
+    animation:fadeIn 1s ease;
+}
+
+.cover-img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    margin-bottom:20px;
+    border:6px solid white;
+}
+
+.card h1{
+    margin-bottom:10px;
+    font-size:2.2rem;
+}
+
+.card p{
+    font-size:1.1rem;
+    margin-bottom:15px;
+}
+
+.card h2{
+    margin-bottom:30px;
+}
+
+/* BUTTONS */
+button{
+    border:none;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#yesBtn{
+    background:linear-gradient(
+        135deg,
+        #ff6b6b,
+        #ffb347);
+
+    color:white;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    font-size:1rem;
+    font-weight:600;
+
+    min-width:180px;
+    height:55px;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 8px 20px rgba(99,102,241,.35);
+
+    transition:.3s;
+}
+#yesBtn:hover{
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 12px 25px rgba(99,102,241,.45);
+}
+#noBtn{
+    background:#ef4444;
+
+    color:white;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    font-size:1rem;
+    font-weight:600;
+
+    min-width:180px;
+    height:55px;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 8px 20px rgba(236,72,153,.35);
+
+    transition:.3s;
+}
+.buttons{
+    position:relative;
+    height:100px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+/* BIRTHDAY */
+
+.birthday-content{
+    text-align:center;
+    max-width:1100px;
+}
+
+.birthday-content h1{
+    font-size:4rem;
+}
+
+.birthday-content h2{
+    color:#b03060;
+    margin-bottom:10px;
+}
+
+.birthday-content h3{
+    margin-bottom:40px;
+}
+
+/* HUSBAND GALLERY */
+
+.husband-gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin-bottom:40px;
+}
+
+.husband-gallery img{
+    width:220px;
+    height:260px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.15);
+
+    transition:.4s;
+}
+
+.husband-gallery img:hover{
+    transform:translateY(-10px);
+}
+
+/* MESSAGE */
+
+.birthday-msg{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+/* LOVE STORY TIMELINE */
+
+.love-story{
+    max-width:1100px;
+    margin:50px auto;
+}
+
+.story-card{
+    background:white;
+    padding:40px;
+    border-radius:30px;
+    margin-bottom:25px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.story-card:hover{
+    transform:translateY(-5px);
+}
+
+.story-card h2{
+    color:#b03060;
+    margin:20px 0 15px;
+    font-size:2rem;
+}
+
+.story-card p{
+    line-height:1.9;
+    font-size:1.1rem;
+}
+
+/* PHOTO GALLERY INSIDE EACH STORY */
+
+.story-gallery{
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+    padding-bottom:10px;
+}
+
+.story-gallery::-webkit-scrollbar{
+    height:8px;
+}
+
+.story-gallery::-webkit-scrollbar-thumb{
+    background:#ffb6c1;
+    border-radius:20px;
+}
+
+.story-gallery img{
+    width:auto;
+    height:420px;
+
+    object-fit:contain;
+
+    border-radius:20px;
+
+    flex-shrink:0;
+
+    border:4px solid white;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.12);
+}
+
+/* CONTINUE BUTTON */
+
+#memoryBtn,
+#letterBtn,
+#openLetter,
+#finalBtn{
+    background:#ff5c8a;
+    color:white;
+
+    padding:15px 30px;
+    border-radius:40px;
+
+    margin-top:20px;
+}
+
+/* MEMORIES */
+
+#memories h1{
+    margin-bottom:40px;
+}
+
+.memory-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+    width:100%;
+    max-width:1200px;
+}
+.memory-grid img{
+    width:100%;
+    height:420px;
+
+    object-fit:contain;
+
+    background:white;
+
+    padding:10px 10px 40px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.12);
+
+    transition:.4s;
+}
+
+.memory-grid img:hover{
+    transform:scale(1.04);
+}
+.memory-item{
+    text-align:center;
+}
+
+.memory-item p{
+    margin-top:12px;
+    font-size:1rem;
+    color:#6b2140;
+    line-height:1.6;
+    font-weight:500;
+}
+
+.birthday-msg{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+/* LETTER */
+
+.letter-content{
+    display:none;
+
+    width:90%;
+    max-width:800px;
+
+    background:white;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.1);
+
+    margin-top:30px;
+
+    text-align:left;
+}
+
+.letter-content h1{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.letter-content p{
+    line-height:2.2;
+    font-size:1.15rem;
+
+    text-align:justify;
+}
+
+.letter-content h1{
+    margin-bottom:20px;
+}
+
+.letter-content p{
+    line-height:2;
+    font-size:1.1rem;
+}
+
+/* FINAL SCREEN */
+
+.final-photo{
+    width:350px;
+
+    height:420px;
+
+    object-fit:cover;
+
+    background:white;
+
+    padding:12px 12px 50px;
+
+    border-radius:10px;
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,.18);
+
+    transform:rotate(-3deg);
+}
+.final-photo{
+    animation:heartbeat 2s infinite;
+}
+
+@keyframes heartbeat{
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.05);
+    }
+}
+/* FLOATING HEARTS */
+
+.heart{
+    position:fixed;
+    bottom:-50px;
+
+    pointer-events:none;
+
+    z-index:9999;
+
+    opacity:.35;
+
+    filter:drop-shadow(
+        0 0 8px rgba(255,92,138,.4)
+    );
+
+    animation:floatUp 8s linear forwards;
+}
+
+@keyframes floatUp{
+
+    0%{
+        transform:
+        translateY(0)
+        rotate(0deg);
+
+        opacity:0;
+    }
+
+    15%{
+        opacity:1;
+    }
+
+    100%{
+        transform:
+        translateY(-110vh)
+        rotate(360deg);
+
+        opacity:0;
+    }
+}
+/* =========================
+   LOVE JOURNEY TIMELINE
+========================= */
+
+.timeline{
+    position:relative;
+    max-width:1400px;
+    margin:60px auto;
+}
+
+.timeline::before{
+    content:'';
+    position:absolute;
+    left:50%;
+    top:0;
+    bottom:0;
+    width:4px;
+    background:linear-gradient(#ffb6c1,#ff5c8a,#ffb6c1);
+    transform:translateX(-50%);
+}
+
+/* TIMELINE ITEM */
+
+.timeline-item{
+    position:relative;
+    width:100%;
+    display:flex;
+    margin:80px 0;
+}
+
+/* LEFT MEMORIES */
+
+.timeline-item.left{
+    justify-content:flex-start;
+}
+
+/* RIGHT MEMORIES */
+
+.timeline-item.right{
+    justify-content:flex-end;
+}
+
+/* HEART ICON */
+
+.timeline-item::before{
+    content:'❤️';
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:40px;
+    height:40px;
+    background:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:16px;
+    box-shadow:0 3px 10px rgba(0,0,0,.12);
+    z-index:100;
+}
+
+/* MEMORY LAYOUT */
+.memory-layout{
+    width:45%;
+    display:flex;
+    align-items:center;
+    gap:100px;
+}
+
+/* ODD MEMORIES */
+
+.timeline-item.left .memory-layout{
+    flex-direction:row;
+}
+
+.timeline-item.left .memory-info{
+    text-align:right !important;
+    padding-left:120px;
+    width:400px;
+}
+
+/* EVEN MEMORIES */
+
+.timeline-item.right .memory-layout{
+    flex-direction:row-reverse;
+}
+
+.timeline-item.right .memory-info{
+    text-align:left;
+    padding-left:40px;
+}
+
+/* IMAGE */
+
+.memory-layout img{
+    width:280px;
+    height:420px;
+    object-fit:cover;
+    border-radius:20px;
+    background:#fff;
+    padding:8px;
+    flex-shrink:0;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+.final-photo{
+    max-width:300px;
+    width:100%;
+    height:auto;
+    object-fit:contain;
+}
+
+/* TEXT */
+.memory-info{
+    flex:1;
+    min-width:300px;
+    max-width:500px;
+
+    display:flex;
+    flex-direction:column;
+}
+.timeline-item.right .memory-info{
+    text-align:left !important;
+    margin-right:50px;
+    max-width:500px;
+}
+.memory-info span{
+    display:inline-block;
+    background:#fff0f5;
+    color:#d63384;
+    padding:8px 18px;
+    border-radius:30px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.memory-info h3{
+    font-size:2.2rem;
+    color:#6b2140;
+    margin-bottom:15px;
+    line-height:1.2;
+}
+
+/* VIDEO */
+
+.love-video{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:20px auto;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .birthday-content h1{
+        font-size:2.5rem;
+    }
+
+    .card h1{
+        font-size:1.8rem;
+    }
+
+    .cover-img{
+        width:170px;
+        height:170px;
+    }
+
+    .timeline::before{
+        left:25px;
+    }
+
+    .timeline-item{
+        justify-content:flex-start !important;
+        padding-left:70px;
+        margin:50px 0;
+    }
+
+    .timeline-item::before{
+        left:50%;
+        margin-left:-35px;
+    }
+
+    .memory-layout{
+        width:100%;
+        flex-direction:column !important;
+        gap:20px;
+    }
+
+    .memory-layout img{
+        width:100%;
+        max-width:320px;
+        height:auto;
+    }
+
+    .memory-info{
+        min-width:auto;
+        text-align:left !important;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .timeline::before{
+        left:25px;
+    }
+
+    .timeline-item{
+        width:100%;
+        left:0 !important;
+
+        padding-left:70px;
+        padding-right:10px;
+    }
+
+    .timeline-item::before{
+        left:-2px !important;
+    }
+}
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .timeline::before{
+        left:25px;
+    }
+
+    .timeline-item{
+        width:100%;
+        left:0 !important;
+        padding-left:70px;
+        padding-right:10px;
+    }
+
+    .timeline-item::before{
+        left:-2px !important;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .birthday-content h1{
+        font-size:2.5rem;
+    }
+
+    .card h1{
+        font-size:1.8rem;
+    }
+
+    .cover-img{
+        width:170px;
+        height:170px;
+    }
+    
+}
+@media(max-width:768px){
+
+    .final-photo{
+        width:90%;
+        max-height:60vh;
+    }
+
+}
+
+.love-video{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:20px auto;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+/* MEMORY 8 SPECIAL IMAGE */
+
+.memory8-img{
+    width:280px !important;
+    height:auto !important;
+    max-height:420px !important;
+    object-fit:contain !important;
+}
+/* MEMORY 11 SPECIAL IMAGE */
+
+.memory11-img{
+    width:280px !important;
+    height:auto !important;
+    max-height:420px !important;
+    object-fit:contain !important;
+}
+.timeline-item.left .memory-info,
+.timeline-item.left .memory-info h3,
+.timeline-item.left .memory-info p,
+.timeline-item.left .memory-info span{
+    text-align:right !important;
+}
+/* FORCE ODD MEMORIES */
+
+.timeline-item.left .memory-info{
+    text-align:right !important;
+    align-items:flex-end !important;
+}
+
+/* FORCE EVEN MEMORIES */
+
+.timeline-item.right .memory-info{
+    text-align:left !important;
+    align-items:flex-start !important;
+}
+/* ODD MEMORIES TEXT ALIGNMENT */
+
+.timeline-item.left .memory-info{
+    text-align:left !important;
+    padding-left:60px !important;
+    max-width:500px;
+}
+
+.timeline-item.left .memory-info h3{
+    text-align:left !important;
+}
+
+.timeline-item.left .memory-info p{
+    text-align:left !important;
+}
